@@ -1,0 +1,82 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Backrest image (garethgeorge/backrest
+    # on Docker Hub, the author's own image),
+    # version-pinned to the v1.14.1 tag for amd64 and
+    # arm64 (verified from the registry index), not
+    # latest. Backrest is a web UI and scheduler for
+    # restic backups in one container; no external
+    # database is needed (verified live).
+    image: garethgeorge/backrest:v1.14.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds everything:
+      # config/config.json (settings and the account),
+      # data/ (Backrest data; the restic binary is
+      # included in the image), cache/,
+      # userdata/ (put files to back up here) and
+      # repos/ (local restic repositories). Only files
+      # placed in userdata/ and remote repositories
+      # (S3, B2, SFTP, rclone, ...) can be backed up;
+      # this does not back up the whole NAS. An empty
+      # folder is safe: the entrypoint wrapper creates
+      # the subfolders, then first start serves the
+      # setup screen (verified live). Keep the folder
+      # private: config.json holds repository
+      # passwords and credentials.
+      - /Volume1/DockerAppData/__APP_ID__/data:/backrest-data
+    # Web interface only (9898 inside the container,
+    # Backrest's own port).
+    ports:
+      - "18208:9898"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Listen on all interfaces inside the container
+      # (the default is 127.0.0.1, unreachable through
+      # the port mapping).
+      - BACKREST_PORT=0.0.0.0:9898
+      - BACKREST_CONFIG=/backrest-data/config/config.json
+      - BACKREST_DATA=/backrest-data/data
+      - XDG_CACHE_HOME=/backrest-data/cache
+    # No credential is packaged and no account is
+    # pre-created. On first start whoever opens the
+    # app first creates the username and password:
+    # open the app and create the account immediately
+    # after installing (see the .lang, disclosed in
+    # all 26 languages). The restic binary is
+    # included in the image (verified live:
+    # /bin/restic 0.19.1). Repository
+    # passwords are handled over plain HTTP, so use
+    # it only on a trusted LAN and never expose it
+    # to the internet (see the .lang). The wrapper
+    # creates the data subfolders, then execs the
+    # image's own entrypoint (tini +
+    # /docker-entrypoint) unchanged.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        mkdir -p /backrest-data/config /backrest-data/data /backrest-data/cache /backrest-data/userdata /backrest-data/repos
+        exec /sbin/tini -- /docker-entrypoint /backrest
+    healthcheck:
+      # HTTP probe of / with wget (present in the
+      # image): / answers 200 both before setup (the
+      # setup screen) and after (the web UI). Proxy
+      # variables are unset first so the probe always
+      # goes directly to loopback. Verified live:
+      # exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:9898/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18208
+    protocol: http

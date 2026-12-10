@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Backrest TOS 7 Docker application.
+# File name MUST be: backrest.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest 是在您的 TerraMaster NAS 单个容器中运行的 restic 备份 Web 界面与调度器，基于作者官方 garethgeorge/backrest Docker Hub 容器镜像打包（GPL-3.0），无需外部数据库。配置、数据、要备份的文件（userdata 文件夹）和本地仓库保存在应用数据文件夹中；只能备份放入 userdata 的文件或远程仓库（S3、B2、SFTP、rclone 等），不能备份整个 NAS。restic 程序已包含在镜像中。没有默认密码：安装后请立即打开应用创建用户名和密码，因为先访问的人可能抢先完成设置。未加密的 HTTP：仅在可信局域网中使用，切勿暴露到互联网。首次下载约 84 MB。"
+
+[zh-hk]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest 是在您的 TerraMaster NAS 單個容器中運行的 restic 備份 Web 介面與排程器，基於作者官方 garethgeorge/backrest Docker Hub 容器映像打包（GPL-3.0），無需外部資料庫。設定、資料、要備份的檔案（userdata 資料夾）和本地倉庫保存在應用程式資料夾中；只能備份放入 userdata 的檔案或遠端倉庫（S3、B2、SFTP、rclone 等），不能備份整個 NAS。restic 程式已包含在映像中。沒有預設密碼：安裝後請立即開啟應用程式建立使用者名稱和密碼，因為先存取的人可能搶先完成設定。未加密的 HTTP：僅在可信區域網路中使用，切勿暴露到互聯網。首次下載約 84 MB。"
+
+[en-us]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest is a web interface and scheduler for restic backups in a single container on your TerraMaster NAS, packaged from the author's official garethgeorge/backrest Docker Hub container image (GPL-3.0). No external database is needed. Configuration, data, files to back up (the userdata folder) and local repositories are stored in the app data folder; only files placed in userdata and remote repositories (S3, B2, SFTP, rclone, etc.) can be backed up, not the whole NAS. The restic program is included in the image. There is no default password: open the app immediately after installing and create the username and password, because anyone who reaches it first could claim the setup. Unencrypted HTTP: trusted LAN only, never expose it to the internet. First download about 84 MB."
+
+[ko-kr]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest는 TerraMaster NAS의 단일 컨테이너에서 실행되는 restic 백업용 웹 인터페이스 및 스케줄러로, 작성자의 공식 garethgeorge/backrest Docker Hub 컨테이너 이미지로 패키징되었습니다(GPL-3.0). 외부 데이터베이스는 필요 없습니다. 설정, 데이터, 백업할 파일(userdata 폴더)과 로컬 저장소는 앱 데이터 폴더에 저장됩니다. userdata에 넣은 파일과 원격 저장소(S3, B2, SFTP, rclone 등)만 백업할 수 있으며 NAS 전체를 백업하지는 않습니다.restic 프로그램은 이미지에 포함되어 있습니다.  기본 비밀번호는 없습니다. 먼저 접근한 사람이 설정을 차지할 수 있으므로 설치 직후 앱을 열어 사용자 이름과 비밀번호를 만드세요. 암호화되지 않은 HTTP이므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드는 약 84 MB입니다."
+
+[ja-jp]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest は TerraMaster NAS 上の単一コンテナで動く restic バックアップの Web UI とスケジューラで、作者公式の garethgeorge/backrest Docker Hub コンテナイメージからパッケージングされています（GPL-3.0）。外部データベースは不要です。設定、データ、バックアップ対象ファイル（userdata フォルダ）、ローカルリポジトリはアプリデータフォルダに保存されます。バックアップできるのは userdata に置いたファイルとリモートリポジトリ（S3、B2、SFTP、rclone 等）のみで、NAS 全体はバックアップできません。restic 本体はイメージに同梱されています。既定パスワードはありません。先にアクセスした人がセットアップを奪えるため、インストール直後にアプリを開いてユーザー名とパスワードを作成してください。平文 HTTP のため信頼できる LAN のみで使い、インターネットに公開しないでください。初回ダウンロードは約 84 MB です。"
+
+[de-de]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest ist eine Weboberfläche und ein Zeitplaner für restic-Backups in einem einzigen Container auf Ihrem TerraMaster NAS, gepackt aus dem offiziellen garethgeorge/backrest Docker-Hub-Container-Image des Autors (GPL-3.0). Keine externe Datenbank ist nötig. Konfiguration, Daten, zu sichernde Dateien (Ordner userdata) und lokale Repositories werden im App-Datenordner gespeichert; gesichert werden können nur Dateien in userdata und entfernte Repositories (S3, B2, SFTP, rclone usw.), nicht das gesamte NAS.Das restic-Programm ist im Image enthalten.  Es gibt kein Standardpasswort: Öffnen Sie die App sofort nach der Installation und erstellen Sie Benutzername und Passwort, denn wer sie zuerst erreicht, könnte die Einrichtung übernehmen. Unverschlüsseltes HTTP: nur in einem vertrauenswürdigen LAN verwenden und niemals dem Internet aussetzen. Erster Download etwa 84 MB."
+
+[fr-fr]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest est une interface web et un planificateur de sauvegardes restic dans un seul conteneur sur votre NAS TerraMaster, empaqueté à partir de l'image de conteneur officielle garethgeorge/backrest de Docker Hub par l'auteur (GPL-3.0). Aucune base externe n'est requise. La configuration, les données, les fichiers à sauvegarder (dossier userdata) et les dépôts locaux sont stockés dans le dossier de données de l'application ; seuls les fichiers placés dans userdata et les dépôts distants (S3, B2, SFTP, rclone, etc.) peuvent être sauvegardés, pas tout le NAS.Le programme restic est inclus dans l'image.  Il n'y a pas de mot de passe par défaut : ouvrez l'application immédiatement après l'installation et créez le nom d'utilisateur et le mot de passe, car quiconque y accède en premier pourrait s'approprier la configuration. HTTP non chiffré : LAN de confiance uniquement, ne jamais l'exposer à internet. Premier téléchargement environ 84 Mo."
+
+[it-it]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest è un'interfaccia web e uno scheduler per backup restic in un singolo container sul tuo NAS TerraMaster, pacchettizzato dall'immagine container ufficiale garethgeorge/backrest di Docker Hub dell'autore (GPL-3.0). Non serve un database esterno. Configurazione, dati, file da salvare (cartella userdata) e repository locali sono salvati nella cartella dati dell'app; si possono salvare solo i file in userdata e repository remoti (S3, B2, SFTP, rclone, ecc.), non l'intero NAS.Il programma restic è incluso nell'immagine.  Non c'è una password predefinita: apri l'app subito dopo l'installazione e crea nome utente e password, perché chi la raggiunge per primo potrebbe appropriarsi della configurazione. HTTP non cifrato: solo LAN fidata, non esporlo mai a internet. Primo download circa 84 MB."
+
+[es-es]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest es una interfaz web y un programador de copias de seguridad restic en un único contenedor en su NAS TerraMaster, empaquetado desde la imagen de contenedor oficial garethgeorge/backrest de Docker Hub del autor (GPL-3.0). No se necesita una base de datos externa. La configuración, los datos, los archivos a respaldar (carpeta userdata) y los repositorios locales se guardan en la carpeta de datos de la aplicación; solo se pueden respaldar los archivos en userdata y repositorios remotos (S3, B2, SFTP, rclone, etc.), no todo el NAS.El programa restic está incluido en la imagen.  No hay contraseña predeterminada: abra la aplicación inmediatamente después de instalarla y cree el usuario y la contraseña, porque quien llegue primero podría apropiarse de la configuración. HTTP sin cifrar: solo LAN de confianza, nunca lo exponga a internet. Primera descarga de unos 84 MB."
+
+[hu-hu]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "A Backrest webes felület és ütemező restic biztonsági mentésekhez egyetlen konténerben a TerraMaster NAS-án, a szerző hivatalos garethgeorge/backrest Docker Hub konténerképéből csomagolva (GPL-3.0). Külső adatbázis nem szükséges. A konfiguráció, az adatok, a mentendő fájlok (userdata mappa) és a helyi tárolók az alkalmazás adatkönyvtárában tárolódnak; csak az userdata mappába tett fájlok és távoli tárolók (S3, B2, SFTP, rclone stb.) menthetők, az egész NAS nem.A restic program része a képnek.  Nincs alapértelmezett jelszó: telepítés után azonnal nyissa meg az alkalmazást, és hozza létre a felhasználónevet és jelszót, mert aki először éri el, átveheti a beállítást. Titkosítatlan HTTP: csak megbízható LAN-on használja, és soha ne tegye ki az internetnek. Első letöltés kb. 84 MB."
+
+[pl-pl]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest to interfejs WWW i harmonogram kopii zapasowych restic w jednym kontenerze na Twoim NAS TerraMaster, spakowany z oficjalnego obrazu kontenera garethgeorge/backrest autora z Docker Hub (GPL-3.0). Zewnętrzna baza danych nie jest potrzebna. Konfiguracja, dane, pliki do kopii (folder userdata) i lokalne repozytoria są przechowywane w folderze danych aplikacji; kopiować można tylko pliki w userdata i zdalne repozytoria (S3, B2, SFTP, rclone itp.), a nie cały NAS.Program restic jest zawarty w obrazie.  Nie ma domyślnego hasła: otwórz aplikację natychmiast po instalacji i utwórz nazwę użytkownika i hasło, ponieważ kto dotrze pierwszy, może przejąć konfigurację. Nieszyfrowane HTTP: tylko zaufana sieć LAN, nigdy nie wystawiaj do internetu. Pierwsze pobranie około 84 MB."
+
+[tr-tr]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan restic yedeklemeleri için bir web arayüzü ve zamanlayıcıdır; yazarın resmi garethgeorge/backrest Docker Hub kapsayıcı görüntüsünden paketlenmiştir (GPL-3.0). Harici veritabanı gerekmez. Yapılandırma, veriler, yedeklenecek dosyalar (userdata klasörü) ve yerel depolar uygulama veri klasöründe saklanır; yalnızca userdata içindeki dosyalar ve uzak depolar (S3, B2, SFTP, rclone vb.) yedeklenebilir, NAS'ın tamamı yedeklenemez.restic programı görüntüye dahildir.  Varsayılan parola yoktur: kurulumdan hemen sonra uygulamayı açıp kullanıcı adı ve parolayı oluşturun, çünkü önce ulaşan kişi kurulumu ele geçirebilir. Şifresiz HTTP: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 84 MB."
+
+[ru-ru]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest — веб-интерфейс и планировщик резервных копий restic в одном контейнере на вашем TerraMaster NAS, упакован из официального образа контейнера автора garethgeorge/backrest на Docker Hub (GPL-3.0). Внешняя база данных не нужна. Конфигурация, данные, файлы для резервного копирования (папка userdata) и локальные репозитории хранятся в папке данных приложения; копировать можно только файлы в userdata и удалённые репозитории (S3, B2, SFTP, rclone и т. д.), а не весь NAS.Программа restic включена в образ.  Пароля по умолчанию нет: откройте приложение сразу после установки и создайте имя пользователя и пароль, потому что тот, кто достигнет его первым, может перехватить настройку. Нешифрованный HTTP: только доверенная LAN, никогда не открывайте в интернет. Первая загрузка около 84 МБ."
+
+[pt-pt]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "O Backrest é uma interface web e um agendador de cópias de segurança restic num único contentor no seu NAS TerraMaster, empacotado a partir da imagem de contentor oficial garethgeorge/backrest do autor no Docker Hub (GPL-3.0). Não é necessária uma base de dados externa. A configuração, os dados, os ficheiros a salvaguardar (pasta userdata) e os repositórios locais são guardados na pasta de dados da aplicação; só podem ser salvaguardados ficheiros em userdata e repositórios remotos (S3, B2, SFTP, rclone, etc.), não todo o NAS.O programa restic está incluído na imagem.  Não há palavra-passe predefinida: abra a aplicação imediatamente após instalar e crie o utilizador e a palavra-passe, porque quem lá chegar primeiro pode ficar com a configuração. HTTP sem encriptação: apenas LAN de confiança, nunca o exponha à internet. Primeira transferência cerca de 84 MB."
+
+[cs-cz]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest je webové rozhraní a plánovač záloh restic v jediném kontejneru na vašem NAS TerraMaster, zabalený z oficiálního kontejnerového obrazu autora garethgeorge/backrest na Docker Hub (GPL-3.0). Externí databáze není potřeba. Konfigurace, data, soubory k zálohování (složka userdata) a místní repozitáře jsou uloženy ve složce dat aplikace; zálohovat lze jen soubory v userdata a vzdálené repozitáře (S3, B2, SFTP, rclone atd.), nikoli celý NAS.Program restic je součástí obrazu.  Výchozí heslo neexistuje: aplikaci otevřete ihned po instalaci a vytvořte uživatelské jméno a heslo, protože kdo se k ní dostane první, může převzít nastavení. Nešifrované HTTP: pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení asi 84 MB."
+
+[da-dk]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest er en webgrænseflade og planlægger til restic-sikkerhedskopier i én container på din TerraMaster NAS, pakket fra forfatterens officielle garethgeorge/backrest Docker Hub-containerimage (GPL-3.0). Ingen ekstern database er nødvendig. Konfiguration, data, filer til sikkerhedskopi (mappen userdata) og lokale arkiver gemmes i appens datamappe; kun filer i userdata og fjernarkiver (S3, B2, SFTP, rclone osv.) kan sikkerhedskopieres, ikke hele NAS'en.Programmet restic er inkluderet i imaget.  Der er ingen standardadgangskode: Åbn appen straks efter installationen og opret brugernavn og adgangskode, for den, der når den først, kan overtage opsætningen. Ukrypteret HTTP: kun betroet LAN, udstil den aldrig på internettet. Første download ca. 84 MB."
+
+[nl-nl]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest is een webinterface en planner voor restic-back-ups in één container op uw TerraMaster NAS, verpakt vanuit de officiële garethgeorge/backrest Docker Hub-containerimage van de auteur (GPL-3.0). Er is geen externe database nodig. Configuratie, gegevens, te back-uppen bestanden (map userdata) en lokale repositories worden bewaard in de app-gegevensmap; alleen bestanden in userdata en externe repositories (S3, B2, SFTP, rclone, enz.) kunnen worden geback-upt, niet de hele NAS.Het programma restic is opgenomen in de image.  Er is geen standaardwachtwoord: open de app direct na installatie en maak de gebruikersnaam en het wachtwoord aan, want wie er als eerste bij is, kan de installatie overnemen. Onversleutelde HTTP: alleen vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 84 MB."
+
+[nb-no]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest er et webgrensesnitt og en planlegger for restic-sikkerhetskopier i én beholder på TerraMaster NAS-en din, pakket fra forfatterens offisielle garethgeorge/backrest Docker Hub-beholderbilde (GPL-3.0). Ingen ekstern database er nødvendig. Konfigurasjon, data, filer som skal sikkerhetskopieres (mappen userdata) og lokale arkiver lagres i appens datamappe; bare filer i userdata og fjernarkiver (S3, B2, SFTP, rclone osv.) kan sikkerhetskopieres, ikke hele NAS-en.Programmet restic er inkludert i bildet.  Det finnes ikke noe standardpassord: åpne appen umiddelbart etter installasjon og opprett brukernavn og passord, for den som når den først kan overta oppsettet. Ukryptert HTTP: kun pålitelig LAN, eksponer den aldri mot internett. Første nedlasting ca. 84 MB."
+
+[sv-se]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest är ett webbgränssnitt och en schemaläggare för restic-säkerhetskopior i en enda container på din TerraMaster NAS, paketerad från författarens officiella garethgeorge/backrest Docker Hub-containerimage (GPL-3.0). Ingen extern databas behövs. Konfiguration, data, filer att säkerhetskopiera (mappen userdata) och lokala arkiv lagras i appens datamapp; endast filer i userdata och fjärrarkiv (S3, B2, SFTP, rclone osv.) kan säkerhetskopieras, inte hela NAS:en.Programmet restic ingår i imagen.  Det finns inget standardlösenord: öppna appen direkt efter installationen och skapa användarnamn och lösenord, för den som når den först kan ta över installationen. Okrypterad HTTP: endast betrott LAN, exponera den aldrig mot internet. Första nedladdning ca 84 MB."
+
+[el-gr]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Το Backrest είναι μια διεπαφή ιστού και προγραμματιστής για αντίγραφα ασφαλείας restic σε ένα κοντέινερ στο TerraMaster NAS σας, συσκευασμένο από την επίσημη εικόνα κοντέινερ garethgeorge/backrest του δημιουργού στο Docker Hub (GPL-3.0). Δεν απαιτείται εξωτερική βάση δεδομένων. Η διαμόρφωση, τα δεδομένα, τα αρχεία για αντίγραφα (φάκελος userdata) και τα τοπικά αποθετήρια αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής· μπορούν να αντιγραφούν μόνο αρχεία στο userdata και απομακρυσμένα αποθετήρια (S3, B2, SFTP, rclone κ.λπ.), όχι ολόκληρο το NAS.Το πρόγραμμα restic περιλαμβάνεται στην εικόνα.  Δεν υπάρχει προεπιλεγμένος κωδικός: ανοίξτε την εφαρμογή αμέσως μετά την εγκατάσταση και δημιουργήστε όνομα χρήστη και κωδικό, γιατί όποιος φτάσει πρώτος μπορεί να καταλάβει τη ρύθμιση. Μη κρυπτογραφημένο HTTP: μόνο αξιόπιστο LAN, ποτέ μην το εκθέτετε στο διαδίκτυο. Πρώτη λήψη περίπου 84 MB."
+
+[ro-ro]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest este o interfață web și un planificator pentru copii de rezervă restic într-un singur container pe NAS-ul dvs. TerraMaster, împachetat din imaginea oficială de container garethgeorge/backrest a autorului de pe Docker Hub (GPL-3.0). Nu este necesară o bază de date externă. Configurația, datele, fișierele de salvat (folderul userdata) și depozitele locale sunt stocate în folderul de date al aplicației; pot fi salvate doar fișierele din userdata și depozite la distanță (S3, B2, SFTP, rclone etc.), nu întregul NAS.Programul restic este inclus în imagine.  Nu există o parolă implicită: deschideți aplicația imediat după instalare și creați numele de utilizator și parola, pentru că cine ajunge primul poate prelua configurarea. HTTP necriptat: doar LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare circa 84 MB."
+
+[th-th]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest เป็นเว็บอินเทอร์เฟซและตัวกำหนดเวลาสำหรับการสำรองข้อมูล restic ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ แพ็กเกจจากอิมเมจคอนเทนเนอร์ทางการ garethgeorge/backrest ของผู้เขียนบน Docker Hub (GPL-3.โปรแกรม restic รวมอยู่ในอิมเมจแล้ว  ไม่มีรหัสผ่านเริ่มต้น: เปิดแอปทันทีหลังติดตั้งและสร้างชื่อผู้ใช้และรหัสผ่าน เพราะใครเข้าถึงก่อนอาจยึดการตั้งค่าได้ HTTP ที่ไม่เข้ารหัส: ใช้เฉพาะ LAN ที่เชื่อถือได้ อย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 84 MB"
+
+[vi-vn]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest là giao diện web và bộ lập lịch cho sao lưu restic trong một container duy nhất trên NAS TerraMaster của bạn, đóng gói từ hình ảnh container chính thức garethgeorge/backrest của tác giả trên Docker Hub (GPL-3.0). Không cần cơ sở dữ liệu bên ngoài. Cấu hình, dữ liệu, tệp cần sao lưu (thư mục userdata) và kho lưu trữ cục bộ được lưu trong thư mục dữ liệu của ứng dụng; chỉ có thể sao lưu tệp trong userdata và kho từ xa (S3, B2, SFTP, rclone, v.v.), không phải toàn bộ NAS.Chương trình restic đã được tích hợp trong hình ảnh.  Không có mật khẩu mặc định: mở ứng dụng ngay sau khi cài đặt và tạo tên người dùng và mật khẩu, vì ai đến trước có thể chiếm quyền thiết lập. HTTP không mã hóa: chỉ dùng trên LAN đáng tin cậy, không bao giờ phơi ra internet. Tải xuống lần đầu khoảng 84 MB."
+
+[id-id]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest adalah antarmuka web dan penjadwal untuk cadangan restic dalam satu kontainer di NAS TerraMaster Anda, dikemas dari image kontainer resmi garethgeorge/backrest milik penulis di Docker Hub (GPL-3.0). Tidak perlu basis data eksternal. Konfigurasi, data, berkas yang akan dicadangkan (folder userdata) dan repositori lokal disimpan di folder data aplikasi; hanya berkas di userdata dan repositori jarak jauh (S3, B2, SFTP, rclone, dll.) yang dapat dicadangkan, bukan seluruh NAS.Program restic sudah termasuk dalam image.  Tidak ada kata sandi bawaan: buka aplikasi segera setelah memasang dan buat nama pengguna dan kata sandi, karena siapa pun yang mencapainya lebih dulu dapat mengambil alih penyiapan. HTTP tanpa enkripsi: hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 84 MB."
+
+[ar-sa]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest هو واجهة ويب ومجدول لنسخ restic الاحتياطية في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُحزَّم من صورة الحاوية الرسمية garethgeorge/backrest للمؤلف على Docker Hub (GPL-3.0). لا حاجة لقاعدة بيانات خارجية. تُحفظ الإعدادات والبيانات والملفات المراد نسخها (مجلد userdata) والمستودعات المحلية في مجلد بيانات التطبيق؛ يمكن نسخ الملفات في userdata والمستودعات البعيدة فقط (S3 وB2 وSFTP وrclone وغيرها)، وليس جهاز NAS بالكامل.برنامج restic مضمّن في الصورة.  لا توجد كلمة مرور افتراضية: افتح التطبيق فورًا بعد التثبيت وأنشئ اسم المستخدم وكلمة المرور، لأن من يصل إليه أولًا قد يستولي على الإعداد. HTTP غير مشفر: شبكة LAN موثوقة فقط، ولا تعرّضه للإنترنت أبدًا. التنزيل الأول نحو 84 MB."
+
+[he-il]
+name = "Backrest"
+auth = "__PUBLISHER__"
+descript = "Backrest הוא ממשק אינטרנט ומתזמן לגיבויי restic במיכל אחד ב-NAS של TerraMaster שלכם, ארוז מתמונת המיכל הרשמית garethgeorge/backrest של המחבר ב-Docker Hub (GPL-3.0). אין צורך במסד נתונים חיצוני. התצורה, הנתונים, הקבצים לגיבוי (תיקיית userdata) והמאגרים המקומיים נשמרים בתיקיית הנתונים של האפליקציה; ניתן לגבות רק קבצים ב-userdata ומאגרים מרוחקים (S3, B2, SFTP, rclone וכו'), לא את כל ה-NAS.תוכנית restic כלולה בתמונה.  אין סיסמת ברירת מחדל: פתחו את האפליקציה מיד לאחר ההתקנה וצרו שם משתמש וסיסמה, כי מי שמגיע ראשון עלול להשתלט על ההגדרה. HTTP לא מוצפן: רשת LAN מהימנה בלבד, לעולם אל תחשפו לאינטרנט. הורדה ראשונה כ-84 MB."
